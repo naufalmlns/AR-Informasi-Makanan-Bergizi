@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="SayurBayamBening" size="1.000000 1.333333" />
+    <ImageTarget name="TelurOrakArik" size="1.000000 1.333333" />
+    <ImageTarget name="TumisJamur" size="1.000000 1.333333" />
+    <ImageTarget name="BandengPresto" size="1.000000 1.333333" />
+    <ImageTarget name="DadaAyamCrispy" size="1.000000 1.333333" />
+    <ImageTarget name="TerongGoreng" size="1.000000 1.333333" />
+    <ImageTarget name="TahuGoreng" size="1.000000 1.333333" />
+    <ImageTarget name="PisangMas" size="1.000000 1.333333" />
+    <ImageTarget name="Pepaya" size="1.000000 1.333333" />
+    <ImageTarget name="SapiLadaHitam" size="1.000000 1.333333" />
+    <ImageTarget name="SeladaTomat" size="1.000000 1.333333" />
+    <ImageTarget name="Salad" size="1.000000 1.333333" />
+    <ImageTarget name="Roti" size="1.000000 1.333333" />
+    <ImageTarget name="MieGoreng" size="1.000000 1.333333" />
+    <ImageTarget name="Capcay" size="1.000000 1.333333" />
+    <ImageTarget name="TelorRebus" size="1.000000 1.333333" />
+    <ImageTarget name="TelorCeplok" size="1.000000 1.333333" />
+    <ImageTarget name="UbiRebus" size="1.000000 1.333333" />
+    <ImageTarget name="Mochi3" size="1.000000 1.333333" />
+    <ImageTarget name="KueSus5" size="1.000000 1.333333" />
+    <ImageTarget name="BrowniesUbi" size="1.000000 1.333333" />
+    <ImageTarget name="Getuk" size="1.000000 1.333333" />
+    <ImageTarget name="Kroket" size="1.000000 1.333333" />
+    <ImageTarget name="KentangGoreng" size="1.000000 1.333333" />
+    <ImageTarget name="Perkedel" size="1.000000 1.333333" />
+    <ImageTarget name="BolaUbi" size="1.000000 1.333333" />
+    <ImageTarget name="PieBuah" size="1.000000 1.333333" />
+    <ImageTarget name="Nasi2" size="1.000000 1.333333" />
+    <ImageTarget name="Edamame" size="1.000000 1.333333" />
+    <ImageTarget name="KueApem" size="1.000000 1.333333" />
+    <ImageTarget name="SosisBakar" size="1.000000 1.333333" />
+    <ImageTarget name="KuePutuAyu" size="1.000000 1.333333" />
+    <ImageTarget name="Bakpao" size="1.000000 1.333333" />
+    <ImageTarget name="Donat" size="1.000000 1.333333" />
+    <ImageTarget name="OndeOnde" size="1.000000 1.333333" />
+  </Tracking>
+</QCARConfig>
